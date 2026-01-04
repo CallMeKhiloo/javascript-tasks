@@ -1,7 +1,7 @@
 function func() {
   var args = [];
   for (var i = 0; i < arguments.length; i++) {
-    args.push(arguments[i]);
+    args.push(arguments[i]); // use unshift instead
   }
   alert(args.reverse());
 }
